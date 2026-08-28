@@ -1,0 +1,14 @@
+INFO: Application started successfully. 
+INFO: CPU monitoring initialized. 
+INFO: Memory usage: 42%. 
+INFO: Network monitoring initialized. 
+INFO: Download speed: 12.4 MB/s.
+INFO: Upload speed: 2.1 MB/s.
+WARNING: CPU usage is above 80%.
+WARNING: Memory usage is approaching the configured limit. 
+WARNING: Network latency is higher than normal. 
+ERROR: Failed to retrieve GPU temperature. 
+ERROR: Network interface disconnected. 
+ERROR: Unable to access system sensor data. 
+INFO: CPU usage returned to normal. 
+INFO: System monitoring running normally.
